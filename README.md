@@ -7,8 +7,8 @@ Welcome to the official project page of the **X1 Plugin Series**. All plugins ar
 
 ---
 
-<a id="plugins"></a><br/>
-## Plugins
+<a id="plugins"></a>
+## Plugins<br/>
 
 ### Neomorph X1
 ![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
