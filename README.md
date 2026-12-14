@@ -43,7 +43,7 @@ Combined stereo reverb and delay effect designed for lush atmospheres, rhythmic 
 ---
 
 ### Neostep X1
-![Version](https://img.shields.io/badge/Version-v0.9.0-38bdf8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
 ![Category](https://img.shields.io/badge/Type-MIDI%20Sequencer-1e2433?style=flat-square)
 
 <img width="690" height="" alt="NeostepX1_Screenshot" src="https://github.com/user-attachments/assets/86c6fa34-0775-4ca8-860b-2adafb558c5e" />
@@ -59,7 +59,7 @@ Combined stereo reverb and delay effect designed for lush atmospheres, rhythmic 
 ---
 
 ### monotone X1
-![Version](https://img.shields.io/badge/Version-v0.9.0-38bdf8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
 ![Category](https://img.shields.io/badge/Type-Mono%20Bass%20Synth-1e2433?style=flat-square)
 
 <img width="690" height="" alt="monotoneX1_Screenshot_1280" src="https://github.com/user-attachments/assets/d76c9d54-ff49-44aa-a905-8340daa45dcb" />
