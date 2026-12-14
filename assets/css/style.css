@@ -55,17 +55,14 @@ section {
 
   #title {
     border-bottom: 1px solid var(--border);
-    text-align: left;
 
     h1 {
       color: var(--text);
       text-shadow: none;
-      text-align: left;
     }
 
     p {
       color: var(--muted);
-      text-align: left;
     }
 
     .credits {
@@ -148,10 +145,4 @@ section {
   #header nav ul li.title {
     display: none; // blendet das Label auf kleinen Screens aus
   }
-}
-
-section #title,
-section #title h1,
-section #title p {
-  text-align: left !important;
 }
