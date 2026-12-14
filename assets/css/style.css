@@ -149,3 +149,9 @@ section {
     display: none; // blendet das Label auf kleinen Screens aus
   }
 }
+
+section #title,
+section #title h1,
+section #title p {
+  text-align: left !important;
+}
