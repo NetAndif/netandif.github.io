@@ -55,18 +55,22 @@ section {
 
   #title {
     border-bottom: 1px solid var(--border);
+    text-align: left;
 
     h1 {
       color: var(--text);
       text-shadow: none;
+      text-align: left;
     }
 
     p {
       color: var(--muted);
+      text-align: left;
     }
 
     .credits {
       color: var(--muted);
+      display: inline-block;
     }
   }
 
