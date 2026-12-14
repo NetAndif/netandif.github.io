@@ -79,7 +79,7 @@ Monophonic analog-style bass synthesizer built for punchy low-end and classic le
 
 | Platform | Architecture | Default Plugin Paths |
 | :--- | :--- | :--- |
-| **macOS** | Universal Binary (Apple Silicon & Intel) | **VST3:** `~/Library/Audio/Plug-Ins/VST3`<br>**AU:** `~/Library/Audio/Plug-Ins/Components` |
+| **macOS** | Apple Silicon | **VST3:** `~/Library/Audio/Plug-Ins/VST3`<br>**AU:** `~/Library/Audio/Plug-Ins/Components` |
 | **Windows** | Windows 10 / 11 (64-bit) | **VST3:** `C:\Program Files\Common Files\VST3` |
 | **Linux** | Ubuntu / Debian (`x86_64`) | **VST3:** `~/.vst3` (or run the standalone binary directly) |
 
