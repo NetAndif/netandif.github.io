@@ -146,3 +146,12 @@ section {
     display: none; // blendet das Label auf kleinen Screens aus
   }
 }
+
+section img[src^="assets/"] {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 1rem 0 1.25rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
