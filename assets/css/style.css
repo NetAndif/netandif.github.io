@@ -116,3 +116,32 @@ section {
     }
   }
 }
+#header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+
+  li.fork,
+  li.downloads {
+    float: none;
+    margin: 0;
+  }
+
+  li.fork {
+    margin-right: auto; // schiebt alle folgenden Einträge nach rechts
+  }
+
+  li.title {
+    float: none;
+    margin: 0 0.25rem 0 0;
+    color: var(--muted);
+    font-size: 0.75rem;
+  }
+}
+
+@media print, screen and (max-width: 480px) {
+  #header nav ul li.title {
+    display: none; // blendet das Label auf kleinen Screens aus
+  }
+}
