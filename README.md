@@ -7,7 +7,7 @@ Welcome to the official project page of the **X1 Plugin Series**. All plugins ar
 
 ---
 
-<a id="plugins"></a>
+<a id="plugins"></a><br/>
 ## Plugins
 
 ### Neomorph X1
