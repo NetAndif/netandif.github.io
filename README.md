@@ -92,3 +92,5 @@ Monophonic analog-style bass synthesizer built for punchy low-end and classic le
 ## Feedback & Support
 
 Feel free to submit questions, feature requests, or bug reports via **GitHub Discussions** or **Issues** in the respective plugin repository.
+
+[![Support the X1 Series](https://img.shields.io/badge/Support%20Development-paypal.biz%2Fnetandif-38bdf8?style=flat-square&logo=paypal&logoColor=white)](https://www.paypal.biz/netandif)
