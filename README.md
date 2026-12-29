@@ -62,7 +62,7 @@ Combined stereo reverb and delay effect designed for lush atmospheres, rhythmic 
 ![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
 ![Category](https://img.shields.io/badge/Type-Mono%20Bass%20Synth-1e2433?style=flat-square)
 
-<img width="690" height="" alt="monotoneX1_Screenshot_1280" src="https://github.com/user-attachments/assets/d76c9d54-ff49-44aa-a905-8340daa45dcb" />
+<img width="690" height="" alt="monotoneX1_Screenshot_1280" src="https://github.com/user-attachments/assets/d17da8f2-4b87-4b09-b0bf-b0d9fb818645" />
 <br/><br/>
 Monophonic analog-style bass synthesizer built for punchy low-end and classic lead sounds.
 
