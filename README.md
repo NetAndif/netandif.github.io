@@ -20,7 +20,7 @@ Versatile synthesizer featuring a clean tabbed interface, flexible modulation ma
 
 * **Voice Modes:** Mono, Poly, and Legato
 * **Modulation:** Free-form envelope generator & modulation matrix
-* **Workflow:** MIDI Learn and factory preset management
+* **Workflow:** MIDI-Learn, factory and user preset management
 
 👉 **[Download (Latest Release)](https://github.com/NetAndif/neomorph-x1/releases/latest)** · **[Source Code & Docs](https://github.com/NetAndif/neomorph-x1)**
 
@@ -67,10 +67,26 @@ Combined stereo reverb and delay effect designed for lush atmospheres, rhythmic 
 Monophonic analog-style bass synthesizer built for punchy low-end and classic lead sounds.
 
 * **Controls:** Direct, musical parameter scaling
-* **Storage:** Modern LCD-style preset bank
-* **Convenience:** Automatic debounced preset saving
+* **Storage:** Auto-Save, Import / Export
+* **Convenience:** Modern, LCD-style preset-bank
 
 👉 **[Download (Latest Release)](https://github.com/NetAndif/monotone-x1/releases/latest)** · **[Source Code & Docs](https://github.com/NetAndif/monotone-x1)**
+
+---
+
+### DeoDrum X1
+![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
+![Category](https://img.shields.io/badge/Type-Drum%20Machine-1e2433?style=flat-square)
+
+<img width="690" height="" alt="NeoDrumX1_Screenshot" src="https://github.com/user-attachments/assets/a2a4a435-8ebc-4934-8442-db811b99df80" />
+<br/><br/>
+DrumKit-Generator and -Player with Hardware-like design & user-friendly interface.
+
+* **Controls:** Direct parameter control per pad / sample
+* **Storage:** Auto-Save, Import / Export
+* **Convenience:** LCD display with inline preset-name editor
+
+👉 **[Download (Latest Release)](https://github.com/NetAndif/neodrum-x1/releases/latest)** · **[Source Code & Docs](https://github.com/NetAndif/neodrum-x1)**
 
 ---
 
