@@ -74,7 +74,7 @@ Monophonic analog-style bass synthesizer built for punchy low-end and classic le
 
 ---
 
-### DeoDrum X1
+### NeoDrum X1
 ![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
 ![Category](https://img.shields.io/badge/Type-Drum%20Machine-1e2433?style=flat-square)
 
