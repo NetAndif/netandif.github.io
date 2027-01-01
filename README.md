@@ -22,7 +22,7 @@ Versatile synthesizer featuring a clean tabbed interface, flexible modulation ma
 * **Modulation:** Free-form envelope generator & modulation matrix
 * **Workflow:** MIDI-Learn, factory and user preset management
 
-👉 **[Download (Latest Release)](https://github.com/NetAndif/neomorph-x1/releases/latest)** · **[Source Code & Docs](https://github.com/NetAndif/neomorph-x1)**
+👉 **[Download (Latest Release)](https://github.com/NetAndif/neomorph-x1/releases/latest)** · **[Source Code & Docs](https://github.com/NetAndif/neomorph-x1)** · **[User-Manual - coming soon](https://netandif.github.io/manuals/NeomorphX1-manual.html)**
 
 ---
 
