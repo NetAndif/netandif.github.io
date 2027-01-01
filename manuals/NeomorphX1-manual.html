@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neomorph X1 – User Manual</title>
+  <style>
+    :root {
+      --bg: #070b10;
+      --bg-sidebar: #0b111a;
+      --bg-card: #101824;
+      --border: #1e2d3f;
+      --text: #e6edf3;
+      --text-muted: #8b9bb0;
+      --cyan: #00f0ff;
+      --pink: #ff3cb4;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      display: flex;
+      min-height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 260px;
+      flex-shrink: 0;
+      background: var(--bg-sidebar);
+      border-right: 1px solid var(--border);
+      padding: 24px 18px;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+      overflow-y: auto;
+    }
+
+    .brand {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      color: var(--cyan);
+      margin-bottom: 4px;
+    }
+
+    .version {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .nav-group {
+      margin-bottom: 20px;
+    }
+
+    .nav-title {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      padding-left: 8px;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 6px 8px;
+      border-radius: 5px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .sidebar a:hover {
+      background: rgba(0, 240, 255, 0.08);
+      color: var(--cyan);
+    }
+
+    .back-link {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+    }
+
+    /* Main Content */
+    .content {
+      flex: 1;
+      max-width: 920px;
+      padding: 40px 48px 80px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-top: 0;
+      margin-bottom: 8px;
+      letter-spacing: 0.02em;
+    }
+
+    .subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 36px;
+    }
+
+    section {
+      margin-bottom: 52px;
+      scroll-margin-top: 24px;
+    }
+
+    h2 {
+      font-size: 1.45rem;
+      color: var(--cyan);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: 1.1rem;
+      color: var(--text);
+      margin-top: 24px;
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    code {
+      background: rgba(0, 240, 255, 0.08);
+      color: var(--cyan);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.88em;
+    }
+
+    /* Screenshot Placeholder */
+    .screenshot {
+      background: var(--bg-card);
+      border: 1px dashed #2e4560;
+      border-radius: 8px;
+      padding: 16px;
+      margin: 20px 0;
+      text-align: center;
+    }
+
+    .screenshot img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 6px;
+      display: block;
+      margin: 0 auto;
+    }
+
+    .placeholder-box {
+      padding: 48px 20px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .placeholder-box strong {
+      display: block;
+      color: var(--pink);
+      margin-bottom: 6px;
+    }
+
+    figcaption {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 10px;
+    }
+
+    /* Tables */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      background: var(--bg-card);
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    th, td {
+      padding: 10px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    th {
+      background: rgba(0, 240, 255, 0.06);
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Callout */
+    .tip {
+      background: rgba(255, 60, 180, 0.06);
+      border-left: 3px solid var(--pink);
+      padding: 12px 16px;
+      border-radius: 0 6px 6px 0;
+      margin: 18px 0;
+      font-size: 0.94rem;
+    }
+
+    .tip strong {
+      color: var(--pink);
+    }
+
+    /* Mobile */
+    @media (max-width: 820px) {
+      body {
+        flex-direction: column;
+      }
+      .sidebar {
+        width: 100%;
+        height: auto;
+        position: static;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+      .content {
+        padding: 28px 20px 60px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="brand">NEOMORPH X1</div>
+    <div class="version">User Manual · v1.1.0</div>
+
+    <div class="nav-group">
+      <div class="nav-title">Getting Started</div>
+      <a href="#overview">Overview</a>
+      <a href="#installation">Installation</a>
+      <a href="#ui-scaling">UI &amp; Scaling</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-title">Sound Engine</div>
+      <a href="#dual-scene">Dual-Scene Architecture</a>
+      <a href="#oscillators">Oscillators &amp; User Waveforms</a>
+      <a href="#filter">Filter &amp; Drive</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-title">Modulation</div>
+      <a href="#step-sequencer">Step Sequencer</a>
+      <a href="#mod-matrix">Mod Matrix &amp; Free EG</a>
+    </div>
+
+    <div class="nav-group">
+      <div class="nav-title">Presets</div>
+      <a href="#factory-presets">Factory Presets</a>
+    </div>
+
+    <div class="back-link">
+      <a href="https://netandif.github.io">← Back to NetAndif</a>
+    </div>
+  </aside>
+
+  <main class="content">
+    <h1>Neomorph X1</h1>
+    <p class="subtitle">Dual-scene wavetable &amp; virtual-analog synthesizer plugin (VST3 / AU / Standalone).</p>
+
+    <section id="overview">
+      <h2>Overview</h2>
+      <p>
+        Neomorph X1 combines two independent synthesis scenes (<strong>Scene 1</strong> and <strong>Scene 2</strong>)
+        with smooth cross-fading via the <strong>Scene Morph</strong> control. Each scene features two oscillators
+        (including custom user waveforms), a multimode filter with drive, dual envelopes, LFO, Free EG, a 4-slot
+        modulation matrix, and a 16-step modulation sequencer.
+      </p>
+
+      <figure class="screenshot">
+        <!-- Sobald dein Bild liegt, placeholder-box löschen und <img> einkommentieren: -->
+        <!-- <img src="images/overview.png" alt="Neomorph X1 Main Interface"> -->
+        <div class="placeholder-box">
+          <strong>[ Screenshot Placeholder ]</strong>
+          images/overview.png – Full plugin UI overview
+        </div>
+        <figcaption>Figure 1: Neomorph X1 main interface.</figcaption>
+      </figure>
+    </section>
+
+    <section id="installation">
+      <h2>Installation</h2>
+      <p>Download the latest release archive for your operating system from GitHub Releases and copy the plugin files into your system's plugin folder:</p>
+      <ul>
+        <li><strong>macOS:</strong> <code>Neomorph X1.vst3</code> / <code>Neomorph X1.component</code> / <code>Neomorph X1.app</code></li>
+        <li><strong>Windows:</strong> <code>Neomorph X1.vst3</code> / <code>Neomorph X1.exe</code></li>
+        <li><strong>Linux:</strong> <code>Neomorph X1.vst3</code> / <code>Neomorph X1</code> (Standalone)</li>
+      </ul>
+      <div class="tip">
+        <strong>Note (macOS):</strong> Since the builds are currently unsigned, macOS Gatekeeper may block the plugin on first launch. You can allow it in System Settings → Privacy &amp; Security.
+      </div>
+    </section>
+
+    <section id="ui-scaling">
+      <h2>UI &amp; Scaling</h2>
+      <p>
+        The interface scales dynamically relative to the <code>1120px</code> base width. Choose a preset resolution
+        (<code>80%</code>, <code>100%</code>, <code>125%</code>, <code>150%</code>) from the UI Scale menu or freely
+        resize the window corner. Both preset and custom window sizes are saved automatically.
+      </p>
+    </section>
+
+    <section id="dual-scene">
+      <h2>Dual-Scene Architecture</h2>
+      <p>
+        Describe here how Scene 1, Scene 2, <strong>Scene Link</strong>, and the <strong>Scene Morph</strong> slider interact.
+      </p>
+    </section>
+
+    <section id="oscillators">
+      <h2>Oscillators &amp; User Waveforms</h2>
+      <p>
+        Each scene provides two oscillators with octave, semitone, detune, position, morph, pan, and level controls.
+        In addition to the built-in waveforms, custom waveforms can be edited directly and are stored in the preset XML.
+      </p>
+
+      <figure class="screenshot">
+        <!-- <img src="images/user-waveform.png" alt="User Waveform Editor"> -->
+        <div class="placeholder-box">
+          <strong>[ Screenshot Placeholder ]</strong>
+          images/user-waveform.png – User Waveform editor view
+        </div>
+        <figcaption>Figure 2: Custom User Waveform editor.</figcaption>
+      </figure>
+    </section>
+
+    <section id="filter">
+      <h2>Filter &amp; Drive</h2>
+      <p>
+        Document filter routing (Both / Osc 1 only / Bypass), filter types, resonance, drive saturation, keytracking, and velocity sensitivity here.
+      </p>
+    </section>
+
+    <section id="step-sequencer">
+      <h2>Step Sequencer</h2>
+      <p>
+        Left-click and drag across the bars to set step values. <strong>Right-click</strong> a step to toggle its gate (active / muted).
+        The LCD displays the active target and exact value while editing.
+      </p>
+
+      <figure class="screenshot">
+        <!-- <img src="images/step-sequencer.png" alt="Step Sequencer"> -->
+        <div class="placeholder-box">
+          <strong>[ Screenshot Placeholder ]</strong>
+          images/step-sequencer.png – Step Sequencer canvas
+        </div>
+        <figcaption>Figure 3: 16-step modulation sequencer.</figcaption>
+      </figure>
+
+      <h3>Available Modes (0–8)</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Index</th>
+            <th>Mode</th>
+            <th>Description</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><code>0</code></td><td>Off</td><td>Sequencer disabled for this scene.</td></tr>
+          <tr><td><code>1</code></td><td>Pitch (Seq)</td><td>Quantized ±12 semitone pitch sequence with gate retriggering and glide.</td></tr>
+          <tr><td><code>2</code></td><td>Filter Cutoff</td><td>Modulates filter cutoff up to ±4 octaves.</td></tr>
+          <tr><td><code>3</code></td><td>Osc Position</td><td>Scans the wavetable / user waveform position.</td></tr>
+          <tr><td><code>4</code></td><td>Scene Morph</td><td>Modulates the crossfade balance between Scene 1 and Scene 2.</td></tr>
+          <tr><td><code>5</code></td><td>Filter Res</td><td>Adds per-step filter resonance accents.</td></tr>
+          <tr><td><code>6</code></td><td>Filter Drive</td><td>Adds per-step saturation / drive.</td></tr>
+          <tr><td><code>7</code></td><td>Stereo Pan</td><td>Pans both oscillators of the scene across the stereo field.</td></tr>
+          <tr><td><code>8</code></td><td>Scene Level</td><td>Tremolo / gating effect. Muted steps target <code>-1.0</code> for true gating.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="mod-matrix">
+      <h2>Mod Matrix &amp; Free EG</h2>
+      <p>
+        Add details and sound-design examples for the 4 modulation matrix slots, LFO 1 (free/sync), and the Free EG here.
+      </p>
+    </section>
+
+    <section id="factory-presets">
+      <h2>Factory Presets</h2>
+      <p>Overview of the included factory presets featuring custom User Waveforms (v1.1.0):</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Presets</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Bass</td><td>Ironclad Sub</td></tr>
+          <tr><td>FX &amp; Soundscapes</td><td>Nebula Veil, Orbital Harmonics</td></tr>
+          <tr><td>Keys &amp; Plucks</td><td>Glass Petal Pluck</td></tr>
+          <tr><td>Leads</td><td>Prism Lead, Wide Sync Split</td></tr>
+          <tr><td>Pads</td><td>Bouncing Drift-Pad, Moonveil Pad, Velvet Orbit Pad</td></tr>
+          <tr><td>Sequences</td><td>Gated Sub Morph, Harmonic Circuit</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+</body>
+</html>
