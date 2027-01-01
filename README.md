@@ -11,7 +11,7 @@ Welcome to the official project page of the **X1 Plugin Series**. All plugins ar
 ## Plugins<br/>
 
 ### Neomorph X1
-![Version](https://img.shields.io/badge/Version-v1.0.0-38bdf8?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.1.0-38bdf8?style=flat-square)
 ![Category](https://img.shields.io/badge/Type-Synthesizer-1e2433?style=flat-square)
 
 <img width="690" height="" alt="Screenshot_NeomorphX1" src="https://github.com/user-attachments/assets/5a710898-2712-4d96-863f-fb73a6566a4a" />
